@@ -1,0 +1,77 @@
+{
+  "stops": [
+    {
+      "name": "Praça do Forró Antigo",
+      "region": "Pernambuco",
+      "theme": "sanfona",
+      "stage": "opening",
+      "minutes": 25,
+      "storyDepth": 82,
+      "accessibility": 90
+    },
+    {
+      "name": "Casa da Congada",
+      "region": "Minas Gerais",
+      "theme": "congada",
+      "stage": "context",
+      "minutes": 35,
+      "storyDepth": 94,
+      "accessibility": 70
+    },
+    {
+      "name": "Terreiro do Maracatu",
+      "region": "Recife",
+      "theme": "maracatu",
+      "stage": "encounter",
+      "minutes": 40,
+      "storyDepth": 96,
+      "accessibility": 65
+    },
+    {
+      "name": "Barracão do Fandango",
+      "region": "Paraná",
+      "theme": "fandango",
+      "stage": "encounter",
+      "minutes": 30,
+      "storyDepth": 85,
+      "accessibility": 75
+    },
+    {
+      "name": "Rio do Carimbó",
+      "region": "Pará",
+      "theme": "carimbó",
+      "stage": "celebration",
+      "minutes": 30,
+      "storyDepth": 88,
+      "accessibility": 60
+    },
+    {
+      "name": "Roda de Coco",
+      "region": "Paraíba",
+      "theme": "coco",
+      "stage": "celebration",
+      "minutes": 25,
+      "storyDepth": 84,
+      "accessibility": 80
+    },
+    {
+      "name": "Varanda da Modinha",
+      "region": "Goiás",
+      "theme": "modinha",
+      "stage": "reflection",
+      "minutes": 20,
+      "storyDepth": 79,
+      "accessibility": 95
+    },
+    {
+      "name": "Feira do Xote",
+      "region": "Caruaru",
+      "theme": "xote",
+      "stage": "celebration",
+      "minutes": 25,
+      "storyDepth": 76,
+      "accessibility": 92
+    }
+  ],
+  "budgetMinutes": 150
+}
